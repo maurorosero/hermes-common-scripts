@@ -7,6 +7,13 @@ por fecha, y para el detalle fino el historial de git es la fuente (`git log --o
 
 ## [Unreleased]
 
+### Añadido
+
+- **`informe_personal.py`** — lanzador del informe diario de la lista `personal`: ejecuta
+  `tareas.py informe` del skill `nextcloud-tasks` desde un cron en modo `no_agent`. El texto
+  sale de una plantilla rellenada con los campos de cada tarea, así que el modelo no lo
+  redacta. Sin nada nuevo, stdout vacío y el scheduler no envía nada.
+
 ## 2026-11-18
 
 ### Añadido
